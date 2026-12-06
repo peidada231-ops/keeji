@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="骐记待办（Keeji）隐私政策：说明开发者不收集个人数据，以及本机日志、可选定位、语音转写、通知与 iCloud 同步的处理方式。">
+  <meta name="description" content="骐记待办（Keeji）隐私政策：说明本机数据、iCloud 私有库同步、可选云端 AI（Google Gemini）授权机制、自愿 AI 报错反馈及各项系统权限的处理方式。">
   <title>隐私政策 / Privacy Policy · Keeji</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -20,145 +20,204 @@
     </div>
   </header>
   <main class="wrap">
-    
+
 <article class="panel">
   <h1>骐记待办隐私政策 / Keeji Privacy Policy</h1>
   <div class="meta">
-    <p>生效日期 / Effective date：2026-11-20</p>
+    <p>生效日期 / Effective date：2026-12-06</p>
     <p>开发者 / Developer：裴川锋（个人开发者 / Individual developer）</p>
     <p>卖家名 / Seller name：裴川锋</p>
-    <p>App：骐记待办（英文名：Keeji）</p>
+    <p>App：骐记待办（英文名：Keeji · iOS &amp; macOS）</p>
     <p>联系邮箱 / Contact：<a href="mailto:peichuanfeng31@icloud.com">peichuanfeng31@icloud.com</a></p>
   </div>
   <p class="lang-switch"><a href="#zh">简体中文</a> · <a href="#en">English</a></p>
   <p>以下中文文本与英文文本具有同等效力；如理解上出现差异，以简体中文文本为准。</p>
+
   <h2 id="zh">简体中文</h2>
-<h3>1. 引言</h3>
-<p>欢迎使用「骐记待办」（下称「本应用」）。本隐私政策说明本应用是否收集个人数据、数据如何处理，以及你享有的选择。本政策旨在满足 App Store 审核指南 5.1.1(i) 对隐私政策的要求：说明收集哪些数据（如有）、如何收集、如何使用、是否与第三方共享、保留与删除方式，以及如何联系开发者。</p>
-<p>本应用是一款原生 iOS 待办 / 任务看板应用。开发者<strong>没有自有服务器</strong>，<strong>不收集任何个人数据</strong>，不设广告，不集成第三方 SDK，不做统计分析，也不要求你注册账号。</p>
-<h3>2. 我们收集哪些数据</h3>
-<p><strong>开发者不会收集、也不会存储你的个人数据。</strong></p>
-<p>具体而言，开发者不会收集或试图获取：</p>
-<ul><li>姓名、电子邮箱、电话号码、地址或其他身份信息（本应用不提供账号注册或登录）</li><li>设备标识符、广告标识符（IDFA）、精确位置或其他用于追踪的标识</li><li>使用分析、崩溃统计或行为数据</li><li>支付卡号、银行账户或 Apple ID 密码（订阅付款由 Apple 处理，见第 6 节）</li><li>你在本应用中创建的待办内容（开发者无法读取这些内容，见第 3、4 节）</li></ul>
-<p>因此，App Store 的 App 隐私标签建议选择 <strong>Data Not Collected（未收集数据）</strong>。若日后功能变化并开始收集数据，开发者将先更新本政策与 App Store 隐私标签，再发布相应版本。</p>
-<h3>3. 本机存储的数据</h3>
-<p>你创建的待办、看板状态、时间、专注计时记录、骐记日志（含手写正文与自动记录的完成/计时事件）、排序和设置等，默认保存在<strong>你的设备本地</strong>。这些数据用于本应用的核心功能，仅在你的设备上处理。</p>
-<ul>
-<li>若你在设置中打开「记录事件地点」，完成待办或结束一次计入日志的计时时，本应用会申请「使用 App 期间」定位，仅获取<strong>一次</strong>当前位置并做一次反地理编码，把得到的<strong>地点名称</strong>写入该条事件。本应用<strong>不进行后台定位</strong>，<strong>不保存行动轨迹</strong>，也<strong>不保存经纬度坐标</strong>。拒绝、超时或无网络时，事件仍会保存，只是没有地点名称。</li>
-<li>你在骐记中添加的<strong>图片和语音录音仅保存在这台设备的本地沙盒</strong>，不会上传到开发者服务器，也不会经由开发者服务器中转。卸载本应用通常会删除这些本机文件。</li>
-<li>卸载本应用通常会删除设备上的本地数据。</li>
-<li>开发者无法访问你设备上的本地数据。</li>
-</ul>
-<h3>4. iCloud 同步（由 Apple 处理）</h3>
-<p>若你在设备上登录了 iCloud，并允许本应用使用 iCloud，本应用会通过 Apple 的 CloudKit <strong>私有库（Private Database）</strong>，将待办以及骐记日志中的手写正文、事件记录（如完成与计时事件，以及你选择记录的地点名称）同步到你自己的 iCloud 账户，以便在你的多台 Apple 设备之间同步。日记中的图片和语音文件仍只保存在本机，不会随 CloudKit 上传。</p>
-<p>请注意：</p>
-<ul><li>同步使用的是<strong>你自己的 iCloud 账户</strong>，不是开发者的服务器。</li><li>CloudKit 私有库中的数据归属于你的 Apple ID，由 <strong>Apple 按照其隐私政策与 iCloud 条款</strong>进行处理。开发者<strong>无法访问、查看、导出或分享</strong>你的私有库内容。</li><li>是否启用 iCloud 由你决定。你可在系统设置中管理 iCloud，或关闭本应用的 iCloud 同步（以系统与本应用届时提供的开关为准）。关闭同步或退出 iCloud 后，本应用仍可在本机使用已保存在设备上的数据，但设备之间将不再通过 iCloud 同步。</li><li>如需删除已同步到 iCloud 的数据，你可通过系统的 iCloud 设置、iCloud 存储管理，或删除本应用的 iCloud 数据来处理（具体路径以 Apple 系统界面为准）。开发者没有一份可代为删除的云端副本。</li></ul>
-<p>关于 Apple 如何处理数据，请参阅：<a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-<p>按照 Apple《App 隐私详情》的说明：若你通过 Apple 的框架或服务（例如 CloudKit）使用功能，开发者只需申报<strong>自己收集</strong>的数据；<strong>无需申报由 Apple 收集的数据</strong>。本应用开发者并不从 CloudKit 收集或读取你的私有数据。</p>
-<h3>5. 通知与同步推送</h3>
-<p>本应用使用两类与推送相关的系统能力，都<strong>不用于营销或广告</strong>：</p>
-<ul>
-<li><strong>本地通知</strong>：在你设置了开始或截止时间时到点提醒；当次计时满 25 分钟时发出休息提醒；以及待办变为已暂停、已超时或已放弃时发出提醒。这些通知在你的设备本地调度和展示，不经过开发者的服务器，开发者也不会因此获得你的通知内容。</li>
-<li><strong>静默远程通知</strong>：本应用启用 <code>remote-notification</code> 后台模式，仅用于 Apple CloudKit 在你自己的设备之间同步私有库数据。这类通知是静默的数据同步，<strong>不会发送任何营销推送</strong>。开发者不把设备令牌用于自有推送服务。</li>
-<li>通知权限是<strong>可选的</strong>。你可在系统设置中随时开启或关闭。拒绝通知权限不会阻止你使用本应用的其他功能（访问付费功能仍须具备有效的试用或订阅，见用户协议）。关闭通知后，计时与日志功能仍可使用，只是可能收不到上述本地提醒。</li>
-<li>本应用不会把付费功能绑定到「必须开启通知」。</li>
-</ul>
-<h3>6. 订阅与付款（由 Apple 处理）</h3>
-<p>本应用仅提供自动续期订阅「骐记待办月度会员」，价格为 <strong>USD $2.99 / 月</strong>（以 App Store 显示的当地价格为准），新用户可免费试用 1 个月。</p>
-<ul><li>购买、试用、续费、取消、退款和发票均由 <strong>Apple</strong> 通过 App Store / StoreKit 处理，适用 Apple 的条款与政策。</li><li>开发者<strong>不会经手</strong>你的付款卡信息、银行账户或 Apple ID 密码，也不会另行建立一套支付系统。</li><li>开发者不会为处理付款而收集你的个人财务数据。Apple 可能按照其自身政策处理交易记录。</li></ul>
-<p>管理或取消订阅：打开 iPhone 或 iPad 的「设置」> Apple ID >「订阅」。你也可以在本应用内使用「管理订阅」入口（以实现时的界面为准）。</p>
-<h3>7. 第三方服务与 SDK</h3>
-<p>本应用：</p>
-<ul><li><strong>无广告</strong></li><li><strong>无第三方分析 / 统计 SDK</strong></li><li><strong>无第三方登录、社交或广告网络 SDK</strong></li><li><strong>不与第三方共享</strong>你的待办或个人数据（开发者本身也不持有这些数据）</li></ul>
-<p>本应用会使用 Apple 系统能力（例如 SwiftUI、本地通知、StoreKit、iCloud / CloudKit）。这些是 Apple 操作系统与平台服务，不是开发者嵌入的第三方追踪工具。</p>
-<h3>8. 数据保留、删除与你的选择</h3>
-<p>因为开发者<strong>不收集、不存储</strong>你的个人数据，开发者这边没有一份可以按请求查阅、更正或删除的用户数据库。</p>
-<p>你仍可以自行管理数据：</p>
-<div class="table-wrap"><table><thead><tr><th>数据类型</th><th>如何处理</th></tr></thead><tbody><tr><td>本机待办、设置、骐记日志、图片与语音</td><td>在应用内编辑或删除；卸载应用通常会清除本机数据</td></tr><tr><td>iCloud 中的待办与日志事件</td><td>通过你的 Apple ID / iCloud 设置管理或删除</td></tr><tr><td>通知、定位、相册、麦克风、语音识别等权限</td><td>在系统设置中更改；核心待办功能不依赖定位、相册或麦克风</td></tr><tr><td>订阅</td><td>在「设置 > Apple ID > 订阅」中管理或取消；退款向 Apple 申请</td></tr></tbody></table></div>
-<p>如你联系开发者提出查阅、删除或其他隐私请求，我们将说明上述情况，并在合理范围内协助你了解如何自行处理本机或 iCloud 中的数据。由于开发者不持有你的个人数据，通常无法直接从开发者侧删除一份「账户档案」。</p>
-<h3>9. 儿童</h3>
-<p>本应用面向一般用户，不是「儿童」类别（Made for Kids）应用，也不专门面向儿童收集数据。开发者<strong>不会故意收集</strong>任何儿童的个人数据。本应用不要求注册，开发者也没有用户账户数据库。</p>
-<p>若你是家长或监护人，并认为儿童向开发者提供了个人数据，请通过下方邮箱联系我们，我们将配合处理。请注意：儿童如在设备上创建待办或开启 iCloud 同步，相关内容保存在该设备及（如已开启）该 Apple ID 的 iCloud 中，由你和 Apple 的家庭与隐私控制进行管理。</p>
-<h3>10. 权限与最小化</h3>
-<p>本应用仅在实现相应功能所需要时请求系统权限，且除通知外，下列权限都是<strong>可选的</strong>，不开放它们也能使用核心待办看板：</p>
-<ul>
-<li><strong>通知</strong>：用于第 5 节所述的本地提醒；静默 CloudKit 同步不向你展示营销通知。</li>
-<li><strong>定位（使用 App 期间）</strong>：仅在你主动打开「记录事件地点」后，于完成待办或结束计入日志的计时时，获取一次当前位置并转换成地点名称。不申请「始终」定位，不后台追踪，不保存轨迹或坐标。</li>
-<li><strong>相册</strong>：仅在你主动向骐记日记添加图片时使用。</li>
-<li><strong>麦克风</strong>：仅在你主动录制语音日志时使用。录音只保存在本机。</li>
-<li><strong>语音识别</strong>：仅在你主动把语音转成文字时，本应用会调用 Apple 的语音识别（<code>SFSpeechRecognizer</code>）。音频由 <strong>Apple 按其隐私政策</strong>处理；开发者不存储、不获取、也不转发该音频。关于 Apple 如何处理语音数据，请参阅 Apple 的隐私政策。</li>
-</ul>
-<p>本应用不要求访问通讯录或其他与上述功能无关的权限。若后续版本需要新的权限，将在系统弹窗中说明用途，并更新本政策。</p>
-<h3>11. 政策变更</h3>
-<p>如本政策发生变更，开发者将更新本页面的生效日期，并在适当时通过 App Store 产品页、应用内说明或新版本更新说明告知。若变更涉及开始收集个人数据，将在收集前更新本政策与 App Store 隐私标签。请定期查阅本页面以了解最新做法。</p>
-<h3>12. 联系我们</h3>
-<p>如对本政策或本应用的隐私做法有疑问，请联系：</p>
-<ul><li>开发者：裴川锋</li><li>邮箱：<a href="mailto:peichuanfeng31@icloud.com">peichuanfeng31@icloud.com</a></li><li>App：骐记待办 / Keeji</li></ul>
-<p>我们会在合理期限内回复。</p>
-<hr>
-<h2 id="en">English</h2>
-<h3>1. Introduction</h3>
-<p>Welcome to Keeji (Chinese name: 骐记待办) (the “App”). This Privacy Policy explains whether the App collects personal data, how data is handled, and the choices available to you. It is intended to meet App Store Review Guideline 5.1.1(i), which requires a privacy policy that identifies what data, if any, is collected, how it is collected, how it is used, whether it is shared with third parties, how it is retained or deleted, and how to contact the developer.</p>
-<p>The App is a native iOS to-do / task-board application. The developer operates <strong>no servers of their own</strong>, <strong>does not collect any personal data</strong>, serves no ads, integrates no third-party SDKs, performs no analytics, and does not require you to create an account.</p>
-<h3>2. What data we collect</h3>
-<p><strong>The developer does not collect or store your personal data.</strong></p>
-<p>In particular, the developer does not collect or seek:</p>
-<ul><li>Name, email address, phone number, postal address, or other identity information (the App has no sign-up or sign-in)</li><li>Device identifiers, advertising identifiers (IDFA), precise location, or other identifiers used for tracking</li><li>Usage analytics, crash statistics, or behavioral data</li><li>Payment card numbers, bank account details, or Apple ID passwords (subscription payments are processed by Apple; see Section 6)</li><li>The to-do content you create in the App (the developer cannot read this content; see Sections 3 and 4)</li></ul>
-<p>Accordingly, the App Store App Privacy label should be set to <strong>Data Not Collected</strong>. If future features change this practice, the developer will update this Policy and the App Privacy label before releasing that version.</p>
-<h3>3. Data stored on your device</h3>
-<p>The to-dos, board status, dates and times, focus-timer records, journal entries (including handwritten text and automatically recorded completion and timer events), sort order, and settings you create are stored <strong>locally on your device</strong> by default. This information is used only to provide the App’s core features and is processed on your device.</p>
-<ul>
-<li>If you turn on “Record event location” in Settings, then when you complete a to-do or finish a journaled timer, the App asks for <strong>When In Use</strong> location permission, takes <strong>one</strong> current location fix, reverse-geocodes it once, and stores the resulting <strong>place name</strong> on that event. The App does <strong>not</strong> perform background location, does <strong>not</strong> save a movement trail, and does <strong>not</strong> store coordinates. If you deny permission, the request times out, or there is no network, the event is still saved, just without a place name.</li>
-<li>Photos and voice recordings you add to the journal are stored <strong>only in the App’s sandbox on that device</strong>. They are not uploaded to a developer-operated server and are not relayed through one. Deleting the App typically removes these local files.</li>
-<li>Deleting the App typically removes local data stored on that device.</li>
-<li>The developer cannot access data stored locally on your device.</li>
-</ul>
-<h3>4. iCloud sync (processed by Apple)</h3>
-<p>If you are signed in to iCloud on your device and allow the App to use iCloud, the App may sync your to-dos and journal text and events (including completion and timer events, and any place names you chose to record) to <strong>your own iCloud account</strong> using Apple’s CloudKit <strong>private database</strong>, so that data can appear across your Apple devices. Journal photos and voice recordings remain on the device and are not uploaded through CloudKit.</p>
-<p>Please note:</p>
-<ul><li>Sync uses <strong>your iCloud account</strong>, not a server operated by the developer.</li><li>Data in the CloudKit private database belongs to your Apple ID and is processed by <strong>Apple under Apple’s Privacy Policy and iCloud terms</strong>. The developer <strong>cannot access, view, export, or share</strong> the contents of your private database.</li><li>iCloud sync is optional. You can manage iCloud in system Settings or turn off iCloud sync for the App (as available in the system or in the App at the time). If you turn off sync or sign out of iCloud, the App can still use data already stored on the device, but devices will no longer sync through iCloud.</li><li>To delete data already synced to iCloud, use your iCloud settings, iCloud storage management, or delete the App’s iCloud data (follow the paths shown in Apple’s system interface). The developer does not hold a separate cloud copy that can be deleted on your behalf.</li></ul>
-<p>For information about how Apple handles data, see: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-<p>Apple’s App Privacy Details state that if you use Apple frameworks or services (such as CloudKit), you should disclose data <strong>you</strong> collect; you are <strong>not responsible for disclosing data collected by Apple</strong>. The developer does not collect or read your private CloudKit data.</p>
-<h3>5. Notifications and sync push</h3>
-<p>The App uses two system capabilities related to notifications. Neither is used for marketing or advertising:</p>
-<ul>
-<li><strong>Local notifications</strong> remind you when a start or due time you set arrives; when the current timer reaches 25 minutes (a break reminder); and when a to-do becomes paused, overdue, or abandoned. These notifications are scheduled and displayed on your device. They do not pass through a developer-operated server, and the developer does not receive your notification content.</li>
-<li><strong>Silent remote notifications</strong>: the App enables the <code>remote-notification</code> background mode solely so Apple CloudKit can sync your private database across your own devices. These notifications are silent data-sync messages and are <strong>not used to send marketing pushes</strong>. The developer does not use device tokens for a first-party push service.</li>
-<li>Notification permission is <strong>optional</strong>. You can turn it on or off in system Settings. Declining permission does not prevent you from using the App’s other features (access to paid features still requires an active trial or subscription, as described in the Terms of Use). If you turn notifications off, timers and the journal still work; you may simply not receive the local reminders above.</li>
-<li>Paid features are not conditioned on granting notification permission.</li>
-</ul>
-<h3>6. Subscriptions and payments (processed by Apple)</h3>
-<p>The App offers a single auto-renewable subscription, “骐记待办月度会员” (Keeji Monthly Membership), at <strong>USD $2.99 per month</strong> (or the equivalent localized price shown on the App Store). New subscribers may use a <strong>one-month free trial</strong>.</p>
-<ul><li>Purchase, trial, renewal, cancellation, refunds, and invoices are processed by <strong>Apple</strong> through the App Store / StoreKit, subject to Apple’s terms and policies.</li><li>The developer <strong>does not receive</strong> your payment card details, bank account information, or Apple ID password, and does not operate a separate payment system.</li><li>The developer does not collect your financial personal data in order to process payment. Apple may process transaction records under its own policies.</li></ul>
-<p>To manage or cancel a subscription, go to Settings on your iPhone or iPad > your Apple ID > Subscriptions. You may also use the “Manage Subscription” control in the App (exact placement to be implemented).</p>
-<h3>7. Third parties and SDKs</h3>
-<p>The App:</p>
-<ul><li>Contains <strong>no advertising</strong></li><li>Integrates <strong>no third-party analytics SDKs</strong></li><li>Integrates <strong>no third-party login, social, or ad-network SDKs</strong></li><li><strong>Does not share</strong> your to-dos or personal data with third parties (the developer does not hold this data)</li></ul>
-<p>The App uses Apple system capabilities (such as SwiftUI, local notifications, StoreKit, and iCloud / CloudKit). These are Apple operating-system and platform services, not third-party tracking tools embedded by the developer.</p>
-<h3>8. Retention, deletion, and your choices</h3>
-<p>Because the developer <strong>does not collect or store</strong> your personal data, the developer does not maintain a user database that can be accessed, corrected, or deleted on request.</p>
-<p>You can still manage your data yourself:</p>
-<div class="table-wrap"><table><thead><tr><th>Type of data</th><th>How to manage it</th></tr></thead><tbody><tr><td>Local to-dos, settings, journal text, photos, and voice recordings</td><td>Edit or delete them in the App; deleting the App typically clears local data</td></tr><tr><td>To-dos and journal events in iCloud</td><td>Manage or delete them through your Apple ID / iCloud settings</td></tr><tr><td>Notification, location, Photos, microphone, and speech-recognition permissions</td><td>Change them in system Settings; core to-do features do not require location, Photos, or the microphone</td></tr><tr><td>Subscription</td><td>Manage or cancel in Settings > Apple ID > Subscriptions; request refunds from Apple</td></tr></tbody></table></div>
-<p>If you contact the developer with an access, deletion, or other privacy request, we will explain the above and, where reasonable, help you understand how to manage data on your device or in iCloud. Because the developer does not hold your personal data, we generally cannot delete an “account file” on the developer’s side.</p>
-<h3>9. Children</h3>
-<p>The App is intended for a general audience. It is not a Made for Kids app and is not directed at collecting data from children. The developer <strong>does not knowingly collect</strong> personal data from children. The App does not require registration, and the developer has no user-account database.</p>
-<p>If you are a parent or guardian and believe a child has provided personal data to the developer, please contact us at the email below and we will help address it. If a child creates to-dos on a device or enables iCloud sync, that content remains on the device and, if enabled, in that Apple ID’s iCloud, and is managed through your and Apple’s family and privacy controls.</p>
-<h3>10. Permissions and data minimization</h3>
-<p>The App requests system permissions only when needed for a feature. Apart from notifications, the following permissions are <strong>optional</strong>; you can use the core to-do board without granting them:</p>
-<ul>
-<li><strong>Notifications</strong>: for the local reminders described in section 5. Silent CloudKit sync does not present marketing notifications.</li>
-<li><strong>Location (When In Use)</strong>: only after you turn on “Record event location,” and only to take one current fix and convert it to a place name when you complete a to-do or finish a journaled timer. The App does not request Always location, does not track in the background, and does not store a trail or coordinates.</li>
-<li><strong>Photos</strong>: only when you choose to add an image to a journal entry.</li>
-<li><strong>Microphone</strong>: only when you choose to record a voice note. Recordings stay on the device.</li>
-<li><strong>Speech recognition</strong>: only when you choose to transcribe a voice note. The App then calls Apple’s speech recognition (<code>SFSpeechRecognizer</code>). The audio is processed by <strong>Apple under Apple’s Privacy Policy</strong>. The developer does not store, receive, or relay that audio. See Apple’s Privacy Policy for how Apple handles speech data.</li>
-</ul>
-<p>The App does not require access to Contacts or other resources unrelated to the features above. If a later version needs a new permission, the system prompt will explain the purpose, and this Policy will be updated.</p>
-<h3>11. Changes to this Policy</h3>
-<p>If this Policy changes, the developer will update the effective date on this page and, where appropriate, provide notice via the App Store product page, an in-app notice, or the “What’s New” text for a new version. If a change involves starting to collect personal data, this Policy and the App Privacy label will be updated before that collection begins. Please review this page periodically.</p>
-<h3>12. Contact</h3>
-<p>If you have questions about this Policy or the App’s privacy practices, contact:</p>
-<ul><li>Developer: Pei Chuanfeng (裴川锋)</li><li>Email: <a href="mailto:peichuanfeng31@icloud.com">peichuanfeng31@icloud.com</a></li><li>App: Keeji / 骐记待办</li></ul>
-<p>We will respond within a reasonable time.</p>
+
+  <h3>1. 引言</h3>
+  <p>欢迎使用「骐记待办」（英文名 Keeji，下称「本应用」）。本隐私政策说明本应用如何处理你的数据、哪些情况下数据会离开设备、是否与第三方共享、保留与删除方式，以及你享有的隐私控制权。</p>
+  <p>本应用是一款原生 iPhone 与 Mac 待办、专注计时与日记应用。本应用<strong>不要求注册或登录开发者账号</strong>，<strong>无广告</strong>，<strong>不集成任何第三方统计、追踪或广告 SDK</strong>。你的待办与日记默认保存在本机，并可由你决定是否通过自己的 iCloud 私有库同步，或在你明确开关授权后使用可选的云端 AI 能力。</p>
+
+  <h3>2. 我们不收集哪些数据，以及可能涉及的数据范围</h3>
+  <p>本应用不要求你提供下列身份信息，也不使用广告追踪数据。你主动输入的文字仍可能包含你自己填写的个人信息。</p>
+  <ul>
+    <li>姓名、电子邮箱、电话号码、住址或开发者账号凭证（本应用无账号体系）</li>
+    <li>设备广告标识符（IDFA）、跨 App 追踪标识或精确经纬度定位轨迹</li>
+    <li>第三方行为分析、画像统计或广告定向数据</li>
+    <li>支付卡号、银行账户或 Apple ID 密码（订阅付款全部由 Apple 处理，见第 7 节）</li>
+  </ul>
+  <p>除下文所述的 Apple 服务外，以下是两类由你主动开启或触发的内容传输：</p>
+  <ul>
+    <li><strong>可选云端 AI（Google Gemini）</strong>：仅当你开启订阅并在「设置 → AI 助手」中手动打开「允许共享给 Gemini」开关后，才会将当次请求所需文本经加密无状态网关发往 Google Gemini 处理（详见第 5 节）。</li>
+    <li><strong>自愿 AI 报错反馈</strong>：仅当你主动在某条 AI 回复上点击「说错了」并确认提交时，才会上传该轮脱敏报错记录用于改进 AI 准确度（详见第 6 节）。</li>
+  </ul>
+
+  <h3>3. 本机存储的数据</h3>
+  <p>你创建的待办、待办集、看板状态、专注计时记录、骐记日志正文与事件、照片/视频/语音/文件附件、自定义词汇与偏好设置，默认保存在<strong>你的设备本地沙盒</strong>中，开发者无法访问你设备上的本地数据。</p>
+  <ul>
+    <li><strong>可选事件地点戳</strong>：仅当你在设置中主动打开「记录事件地点」后，在完成待办或结束一次计入日志的计时时，本应用才会请求「使用 App 期间」定位，获取<strong>一次</strong>当前位置并反地理编码为<strong>地点名称</strong>写入该条事件。本应用<strong>不进行后台定位</strong>，<strong>不保存行动轨迹</strong>，也<strong>不保存经纬度坐标</strong>。</li>
+    <li><strong>本地文件夹导出 / Obsidian 同步</strong>：若你主动选择本机目录导出日志或同步至 Obsidian 仓库，本应用仅访问你通过系统文件选择器明确授权的目录。</li>
+    <li>卸载本应用不会自动删除 iCloud 同步数据或已提交的反馈。</li>
+  </ul>
+
+  <h3>4. iCloud 同步（由 Apple 处理）</h3>
+  <p>若你在设备上登录了 iCloud 且拥有有效订阅，本应用会通过 Apple 的 CloudKit <strong>私有库（Private Database）</strong>，在你的 iPhone 与 Mac 之间同步你的待办、计时状态、多任务工作框、AI 对话历史与偏好、骐记日志正文与事件，以及你在日记中添加的<strong>图片、语音、视频和文件附件</strong>。</p>
+  <ul>
+    <li>同步数据存储在<strong>你自己的 Apple ID iCloud 私有库</strong>中，受 <strong>Apple 隐私政策与 iCloud 条款</strong>保护；开发者<strong>无法访问、查看、导出或分享</strong>你的私有库内容。</li>
+    <li>你可随时在系统 iCloud 设置中关闭本应用的 iCloud 同步，或在 iCloud 存储管理中删除本应用的云端数据。</li>
+    <li>关于 Apple 如何处理 iCloud 数据，请参阅：<a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+  </ul>
+
+  <h3>5. 可选云端 AI（Google Gemini）与第三方数据共享说明</h3>
+  <p>本应用优先使用本机确定性规则引擎与设备支持的 <strong>Apple Intelligence 端侧智能</strong>（完全在设备本地运行，数据不离开设备）。对于复杂任务拆解、复盘或语音日记 AI 润色，Keeji Pro / Ultra 订阅用户可选择启用 <strong>Google Gemini 云端大模型</strong>：</p>
+  <ul>
+    <li><strong>严格显式授权（默认受开关控制）</strong>：云端 AI 必须由你在「设置 → AI 助手」中手动打开「允许共享给 Gemini」后才会启用；<strong>日志只读点评权限默认严格关闭</strong>，须由你单独二次确认开启。你可随时关闭任一开关立即撤回授权。</li>
+    <li><strong>发送的数据范围</strong>：授权后，仅在触发云端请求时，通过 HTTPS/TLS 传输你的当次提问、相关待办摘要、近期 AI 对话上下文、待办偏好与自定义热词，或你主动请求润色的语音转写纯文字。若你额外开启「允许 AI 阅读日志（仅只读）」，则仅附带近期日志纯文字摘要；<strong>绝不上传任何照片、视频或原始语音音频文件</strong>。</li>
+    <li><strong>托管网关（Cloudflare Workers）</strong>：Keeji 通过 HTTPS 接收请求，验证 Apple 签名的 StoreKit 2 订阅交易，再将必要的文本发给 Google Gemini API。网关不把提问、待办或日记正文写入数据库。Cloudflare D1 按原始订阅交易号（<code>originalTransactionId</code>）保存套餐、试用状态、请求次数、Token 和额度用量及更新时间，用于校验订阅和执行额度限制。该交易号不是付款卡号或 Apple ID，但用于识别同一笔订阅。</li>
+    <li><strong>Google 如何处理内容</strong>：根据 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 条款</a>，付费服务不会使用提示词和回复改进 Google 产品，但 Google 可能为安全、防滥用或履行法律义务，在有限时间内记录这些内容。Keeji 不出售这些数据，也不将其交给广告商或数据经纪商。</li>
+  </ul>
+
+  <h3>6. 自愿 AI 报错反馈</h3>
+  <p>当你认为某次 AI 回答或待办操作不准确，并<strong>主动点击「说错了」且确认提交反馈</strong>时，本应用会将该单轮对话的提问文本、AI 回复、动作执行摘要、可选的期望备注，以及版本号/系统平台/语言，经密钥脱敏后提交至 CloudKit 公有库（<code>AIFeedback</code>）用于开发者排查和改进 AI 解析准确度。</p>
+  <ul>
+    <li>绝不静默自动上报；仅在你主动点击确认后才发送。</li>
+    <li>应用不会附上完整待办清单、日记快照、媒体附件、Apple ID 或设备唯一标识符。反馈原文可能包含你在这轮对话或备注中输入的信息；CloudKit 可能附带创建记录所需的系统元数据。提交前请检查内容。</li>
+    <li>该表已关闭公众与普通用户读取权限（仅写不读），其他用户无法查阅你的反馈。</li>
+  </ul>
+
+  <h3>7. 通知、静默同步与订阅付款</h3>
+  <ul>
+    <li><strong>本地通知</strong>：用于待办开始/截止提醒、连续计时 25 分钟休息提醒及待办超时/暂停提醒，完全在设备本地调度展示。</li>
+    <li><strong>静默远程通知</strong>：仅用于 Apple CloudKit 在你的设备之间触发静默数据同步，<strong>绝不发送任何营销或广告推送</strong>。</li>
+    <li><strong>订阅与付款（由 Apple 处理）</strong>：本应用通过 Apple App Store / StoreKit 提供 <strong>Keeji Pro</strong>（月付 / 年付）与 <strong>Keeji Ultra</strong>（月付）自动续期订阅，支持 iPhone 与 Mac 通用购买；具体价格及适用免费试用期以应用内购买页实时显示为准。付款、续订、管理与退款全部由 Apple 处理，开发者不接触你的付款信息。</li>
+  </ul>
+
+  <h3>8. 数据保留、删除与你的选择</h3>
+  <div class="table-wrap"><table><thead><tr><th>数据类型</th><th>如何管理或删除</th></tr></thead><tbody>
+    <tr><td>本机待办、设置、骐记日志及媒体附件</td><td>在应用内编辑或删除；在 macOS 上移除应用可能保留本机数据</td></tr>
+    <tr><td>iCloud 私有库中的同步数据（含日记附件）</td><td>通过系统「设置 &gt; Apple ID &gt; iCloud &gt; 管理存储空间」删除</td></tr>
+    <tr><td>云端 AI（Gemini）数据共享授权</td><td>随时在应用内「设置 &gt; AI 助手」关闭「允许共享给 Gemini」或「允许 AI 阅读日志」</td></tr>
+    <tr><td>订阅交易号与配额记录</td><td>用于校验订阅和执行额度限制；如需查询或请求删除，可联系开发者</td></tr>
+    <tr><td>主动提交的 AI 报错反馈</td><td>用于排查和改进；如需请求删除，可联系开发者并提供大致提交时间，便于定位</td></tr>
+    <tr><td>定位、相机、相册、麦克风、语音识别、通知权限</td><td>随时在 iOS / macOS 系统设置中撤回</td></tr>
+    <tr><td>订阅管理与退款</td><td>在 Apple ID「订阅」设置中管理或取消；退款向 Apple 申请</td></tr>
+  </tbody></table></div>
+
+  <h3>9. 儿童</h3>
+  <p>本应用面向一般用户，不是「儿童」类别（Made for Kids）应用，也不会故意收集任何儿童的个人身份数据。若你是家长或监护人并对本应用隐私有任何疑问，请通过下方邮箱联系我们。</p>
+
+  <h3>10. 权限最小化</h3>
+  <p>所有系统权限仅在对应功能触发时按需申请，均不强制捆绑核心待办功能：</p>
+  <ul>
+    <li><strong>通知</strong>：本地待办与计时提醒。</li>
+    <li><strong>定位（使用 App 期间）</strong>：仅在手动开启「记录事件地点」后获取一次地点名称，不后台追踪、不存坐标。</li>
+    <li><strong>相机与相册</strong>：仅在你主动拍照或从相册插入图片/视频到日记，或自定义 AI 头像时使用。</li>
+    <li><strong>麦克风与语音识别</strong>：仅在你主动录制语音日志或输入语音指令时使用。语音转写调用 Apple 系统 <code>SFSpeechRecognizer</code>（由 Apple 按其隐私政策处理），不会将原始音频发送至第三方 AI。</li>
+  </ul>
+
+  <h3>11. 政策变更</h3>
+  <p>如本政策发生变更，开发者将更新本页面的生效日期，并在适当时通过 App Store 更新说明或应用内提示告知。</p>
+
+  <h3>12. 联系我们</h3>
+  <ul>
+    <li>开发者：裴川锋</li>
+    <li>邮箱：<a href="mailto:peichuanfeng31@icloud.com">peichuanfeng31@icloud.com</a></li>
+    <li>App：骐记待办 / Keeji</li>
+  </ul>
+
+  <hr>
+  <h2 id="en">English</h2>
+
+  <h3>1. Introduction</h3>
+  <p>Welcome to Keeji (Chinese name: 骐记待办) (the “App”). This Privacy Policy explains how the App handles your data, when data leaves your device, whether data is shared with third parties, how it is retained or deleted, and the privacy controls available to you.</p>
+  <p>Keeji is a native iPhone and Mac to-do, focus timer, and journaling app. It requires <strong>no developer account sign-up</strong>, shows <strong>no ads</strong>, and integrates <strong>no third-party analytics, tracking, or advertising SDKs</strong>. Your data is stored locally on your device by default, with optional sync through your own iCloud private database and optional, explicitly authorized cloud AI processing.</p>
+
+  <h3>2. What We Do Not Collect &amp; Scope of Data Processing</h3>
+  <p>Keeji does not ask you for the identity information below or use advertising tracking data. Text you choose to enter may still contain personal information you included.</p>
+  <ul>
+    <li>Your name, email address, phone number, postal address, or account credentials (there is no sign-up or login)</li>
+    <li>Advertising identifiers (IDFA), cross-app tracking identifiers, or continuous GPS location trails</li>
+    <li>Third-party usage analytics, profiling, or behavioral ad data</li>
+    <li>Payment card details, bank accounts, or Apple ID passwords (all billing is handled by Apple; see Section 7)</li>
+  </ul>
+  <p>In addition to the Apple services described below, these are two ways you can choose to send content off your device:</p>
+  <ul>
+    <li><strong>Opt-in Cloud AI (Google Gemini)</strong>: only after you subscribe and explicitly turn on “Allow sharing with Gemini” in Settings → AI Assistant (see Section 5).</li>
+    <li><strong>Voluntary AI Error Feedback</strong>: only when you actively tap “That’s wrong” on an AI reply and confirm submission (see Section 6).</li>
+  </ul>
+
+  <h3>3. Data Stored on Your Device</h3>
+  <p>Your to-dos, sets, board status, focus-timer records, journal entries and events, photos/videos/voice notes/file attachments, custom vocabulary, and preferences are stored in <strong>your device’s local sandbox</strong> by default. The developer cannot access your local device data.</p>
+  <ul>
+    <li><strong>Optional Event Location Stamp</strong>: only if you turn on “Record event location” in Settings, the App requests <strong>When In Use</strong> location permission to take a single fix, reverse-geocode it into a <strong>place name</strong>, and attach that place name to the completed/timed event. The App does <strong>not</strong> use background location, does <strong>not</strong> store coordinates, and does <strong>not</strong> record movement trails.</li>
+    <li><strong>Local Folder Export / Obsidian Sync</strong>: if you choose to export or sync journal notes to a local folder (such as an Obsidian vault), the App accesses only the folder you explicitly select via the system file picker.</li>
+    <li>Deleting the App typically removes local data on that device.</li>
+  </ul>
+
+  <h3>4. iCloud Sync (Processed by Apple)</h3>
+  <p>If you are signed in to iCloud and hold an active subscription, the App syncs your to-dos, timers, multitask focus box, AI chat history and preferences, journal text and events, and <strong>journal attachments (photos, voice notes, videos, and files)</strong> across your iPhone and Mac using Apple’s CloudKit <strong>Private Database</strong>.</p>
+  <ul>
+    <li>All synced records live in <strong>your own Apple ID’s iCloud Private Database</strong> under <strong>Apple’s Privacy Policy and iCloud terms</strong>. The developer <strong>cannot access, view, export, or share</strong> your private database.</li>
+    <li>You can disable iCloud sync or delete the App’s iCloud data at any time in Apple system iCloud Settings.</li>
+    <li>See Apple’s Privacy Policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+  </ul>
+
+  <h3>5. Optional Cloud AI (Google Gemini) &amp; Third-Party Sharing Disclosure</h3>
+  <p>Keeji prioritizes local deterministic rules and <strong>Apple Intelligence</strong> on-device models (which run entirely on your device). For complex planning, breakdowns, reviews, or transcript polishing, Keeji Pro / Ultra subscribers may optionally enable <strong>Google Gemini Cloud AI</strong>:</p>
+  <ul>
+    <li><strong>Explicit Opt-In Control</strong>: Cloud AI is only used after you manually turn on “Allow sharing with Gemini” in Settings → AI Assistant. <strong>Read-only journal access is off by default</strong> and requires a separate explicit confirmation. You can turn either toggle off at any time to immediately revoke permission.</li>
+    <li><strong>Data Sent When Authorized</strong>: Only when a cloud request is made, the App sends over HTTPS/TLS your prompt, relevant to-do context, recent AI chat history, scheduling preferences/vocabulary, or the plain-text transcript you asked to polish. If you separately enabled read-only journal review, only recent journal text summaries are included; <strong>photos, videos, and raw audio recordings are never uploaded to Cloud AI</strong>.</li>
+    <li><strong>Managed Gateway (Cloudflare Workers)</strong>: Keeji receives requests over HTTPS, verifies the Apple-signed StoreKit 2 subscription transaction, and forwards the necessary text to the Google Gemini API. The gateway does not write prompts, to-dos, or journal text to its database. Cloudflare D1 stores plan, trial status, request counts, token and quota usage, and update time under the original subscription transaction identifier (<code>originalTransactionId</code>) to verify access and enforce limits. This is not your payment card number or Apple ID, but it identifies the same subscription over time.</li>
+    <li><strong>How Google handles content</strong>: Under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>, Google does not use prompts or replies from its paid services to improve its products. It may log them for a limited time for security, abuse prevention, or legally required disclosures. Keeji does not sell this data or share it with advertisers or data brokers.</li>
+  </ul>
+
+  <h3>6. Voluntary AI Error Feedback</h3>
+  <p>Only when you actively tap “That’s wrong” on an AI response and confirm submission, the App sends that turn’s prompt, AI reply, planned/executed action summary, optional user note, and app version/platform/language (with API keys redacted) to CloudKit (<code>AIFeedback</code>) so the developer can improve AI accuracy.</p>
+  <ul>
+    <li>Never sent silently or automatically.</li>
+    <li>Keeji does not attach your full to-do board, journal snapshot, media files, Apple ID, or device identifiers. Feedback text can include information entered in the conversation or note, and CloudKit may attach system metadata needed to create the record. Check the content before submitting.</li>
+    <li>Public and authenticated read access is disabled (write-only for users), so no other user can read your feedback.</li>
+  </ul>
+
+  <h3>7. Notifications, Silent Sync &amp; Subscriptions</h3>
+  <ul>
+    <li><strong>Local Notifications</strong>: scheduled locally on your device for start/due alerts, 25-minute focus break reminders, and overdue/paused notices.</li>
+    <li><strong>Silent Remote Notifications</strong>: used exclusively by Apple CloudKit for background private-database sync; <strong>never used for marketing pushes</strong>.</li>
+    <li><strong>Subscriptions (Processed by Apple)</strong>: Keeji offers auto-renewable <strong>Keeji Pro</strong> (monthly / yearly) and <strong>Keeji Ultra</strong> (monthly) subscriptions as a Universal Purchase across iPhone and Mac. Exact prices and any eligible introductory free trial are shown dynamically in the App Store purchase sheet. Billing, renewals, and refunds are handled exclusively by Apple.</li>
+  </ul>
+
+  <h3>8. Retention, Deletion &amp; Your Choices</h3>
+  <div class="table-wrap"><table><thead><tr><th>Type of data</th><th>How to manage or delete</th></tr></thead><tbody>
+    <tr><td>Local to-dos, settings, journal entries &amp; attachments</td><td>Edit or delete in the App. Removing the app may leave app data on macOS.</td></tr>
+    <tr><td>iCloud Private Database data (including attachments)</td><td>Manage or delete in Settings &gt; Apple ID &gt; iCloud &gt; Manage Storage</td></tr>
+    <tr><td>Cloud AI (Gemini) sharing consent</td><td>Toggle off “Allow sharing with Gemini” or “Allow AI to read journal” anytime in Settings &gt; AI Assistant</td></tr>
+    <tr><td>Subscription transaction identifier and quota records</td><td>Used to verify access and enforce quotas. Contact the developer to ask about access or deletion.</td></tr>
+    <tr><td>AI error feedback you submit</td><td>Used to investigate and improve the feature. To request deletion, contact the developer with the approximate submission time so we can locate it.</td></tr>
+    <tr><td>Location, Camera, Photos, Microphone, Speech &amp; Notifications</td><td>Manage or revoke anytime in iOS / macOS System Settings</td></tr>
+    <tr><td>Subscriptions &amp; refunds</td><td>Manage or cancel in Apple ID Subscriptions; request refunds from Apple</td></tr>
+  </tbody></table></div>
+
+  <h3>9. Children</h3>
+  <p>The App is intended for a general audience, is not directed to children under 13, and does not knowingly collect personal data from children. Parents or guardians with questions may contact us at the email below.</p>
+
+  <h3>10. Permissions &amp; Data Minimization</h3>
+  <ul>
+    <li><strong>Notifications</strong>: local task and timer reminders.</li>
+    <li><strong>Location (When In Use)</strong>: one-shot place-name lookup only when you opt in to “Record event location”; no background tracking or stored coordinates.</li>
+    <li><strong>Camera &amp; Photos</strong>: only when you capture or attach media to a journal entry or choose a custom AI avatar.</li>
+    <li><strong>Microphone &amp; Speech Recognition</strong>: only when you record voice notes or voice commands. Transcription uses Apple’s <code>SFSpeechRecognizer</code> under Apple’s Privacy Policy; raw audio is never sent to third-party AI.</li>
+  </ul>
+
+  <h3>11. Changes to This Policy</h3>
+  <p>If this Policy changes, we will update the effective date on this page and notify users via App Store release notes or an in-app notice where appropriate.</p>
+
+  <h3>12. Contact</h3>
+  <ul>
+    <li>Developer: Pei Chuanfeng (裴川锋)</li>
+    <li>Email: <a href="mailto:peichuanfeng31@icloud.com">peichuanfeng31@icloud.com</a></li>
+    <li>App: Keeji / 骐记待办</li>
+  </ul>
 </article>
 
   </main>

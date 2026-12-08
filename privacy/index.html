@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="骐记待办（Keeji）隐私政策：说明本机数据、iCloud 私有库同步、可选云端 AI（Google Gemini）授权机制、自愿 AI 报错反馈及各项系统权限的处理方式。">
+  <meta name="description" content="骐记待办（Keeji）隐私政策：说明本机数据、iCloud 私有库同步、可选云端 AI（Google Gemini）授权机制、自愿匿名 AI 报错反馈及各项系统权限的处理方式。">
   <title>隐私政策 / Privacy Policy · Keeji</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -24,7 +24,7 @@
 <article class="panel">
   <h1>骐记待办隐私政策 / Keeji Privacy Policy</h1>
   <div class="meta">
-    <p>生效日期 / Effective date：2026-12-06</p>
+    <p>生效日期 / Effective date：2026-12-08</p>
     <p>开发者 / Developer：裴川锋（个人开发者 / Individual developer）</p>
     <p>卖家名 / Seller name：裴川锋</p>
     <p>App：骐记待办（英文名：Keeji · iOS &amp; macOS）</p>
@@ -36,33 +36,41 @@
   <h2 id="zh">简体中文</h2>
 
   <h3>1. 引言</h3>
-  <p>欢迎使用「骐记待办」（英文名 Keeji，下称「本应用」）。本隐私政策说明本应用如何处理你的数据、哪些情况下数据会离开设备、是否与第三方共享、保留与删除方式，以及你享有的隐私控制权。</p>
+  <p>欢迎使用「骐记待办」（英文名 Keeji，下称「本应用」）。本隐私政策说明本应用如何处理你的数据、哪些情况下数据会离开设备、是否与第三方共享、保留与删除方式，以及你享有的隐私控制权。本政策旨在满足 Apple App Store 审核指南 5.1.1(i) 与 5.1.2(i) 对隐私披露与第三方 AI 数据授权的要求。</p>
   <p>本应用是一款原生 iPhone 与 Mac 待办、专注计时与日记应用。本应用<strong>不要求注册或登录开发者账号</strong>，<strong>无广告</strong>，<strong>不集成任何第三方统计、追踪或广告 SDK</strong>。你的待办与日记默认保存在本机，并可由你决定是否通过自己的 iCloud 私有库同步，或在你明确开关授权后使用可选的云端 AI 能力。</p>
 
   <h3>2. 我们不收集哪些数据，以及可能涉及的数据范围</h3>
-  <p>本应用不要求你提供下列身份信息，也不使用广告追踪数据。你主动输入的文字仍可能包含你自己填写的个人信息。</p>
+  <p>开发者<strong>绝不收集</strong>以下个人身份或追踪数据：</p>
   <ul>
     <li>姓名、电子邮箱、电话号码、住址或开发者账号凭证（本应用无账号体系）</li>
     <li>设备广告标识符（IDFA）、跨 App 追踪标识或精确经纬度定位轨迹</li>
     <li>第三方行为分析、画像统计或广告定向数据</li>
     <li>支付卡号、银行账户或 Apple ID 密码（订阅付款全部由 Apple 处理，见第 7 节）</li>
   </ul>
-  <p>除下文所述的 Apple 服务外，以下是两类由你主动开启或触发的内容传输：</p>
+  <p>仅在以下两类由你<strong>主动开启或主动点击触发</strong>的场景中，相关内容才会按最小必要原则传输处理：</p>
   <ul>
     <li><strong>可选云端 AI（Google Gemini）</strong>：仅当你开启订阅并在「设置 → AI 助手」中手动打开「允许共享给 Gemini」开关后，才会将当次请求所需文本经加密无状态网关发往 Google Gemini 处理（详见第 5 节）。</li>
-    <li><strong>自愿 AI 报错反馈</strong>：仅当你主动在某条 AI 回复上点击「说错了」并确认提交时，才会上传该轮脱敏报错记录用于改进 AI 准确度（详见第 6 节）。</li>
+    <li><strong>自愿匿名 AI 报错反馈</strong>：仅当你主动在某条 AI 回复上点击「说错了」并确认提交时，才会上传该轮脱敏报错记录用于改进 AI 准确度（详见第 6 节）。</li>
   </ul>
+  <p>据此，本应用在 App Store 隐私营养标签中如实申报以下 4 项（全部<strong>仅用于 App 功能</strong>、<strong>绝不用于追踪</strong>；前 3 项因关联了 Apple 匿名订阅交易号 <code>originalTransactionId</code> 或 CloudKit 容器创建者标识按规范标注为「关联到用户」，不含你的真实姓名、邮箱或手机号；粗略位置标注为「不关联用户」）：</p>
+  <ul>
+    <li><strong>购买项目 → 购买记录</strong>：云端 AI 托管网关按 StoreKit 订阅档位与匿名交易号校验会员权益与配额；</li>
+    <li><strong>用户内容 → 其他用户内容</strong>：仅在你主动开启云端 AI 共享或主动提交 AI 报错反馈时传输的纯文字内容；</li>
+    <li><strong>使用数据 → 产品交互</strong>：云端 AI 额度调用次数/Token 计数与自愿报错反馈中的功能路由信息；</li>
+    <li><strong>位置 → 粗略位置（不关联用户）</strong>：仅在你手动开启「记录事件地点」时单次获取地点名称，不后台追踪、不存经纬度。</li>
+  </ul>
+  <p>本应用<strong>不收集</strong>你的精确位置或音频数据至开发者服务器或第三方 AI（详见第 3、5、10 节）。</p>
 
   <h3>3. 本机存储的数据</h3>
   <p>你创建的待办、待办集、看板状态、专注计时记录、骐记日志正文与事件、照片/视频/语音/文件附件、自定义词汇与偏好设置，默认保存在<strong>你的设备本地沙盒</strong>中，开发者无法访问你设备上的本地数据。</p>
   <ul>
     <li><strong>可选事件地点戳</strong>：仅当你在设置中主动打开「记录事件地点」后，在完成待办或结束一次计入日志的计时时，本应用才会请求「使用 App 期间」定位，获取<strong>一次</strong>当前位置并反地理编码为<strong>地点名称</strong>写入该条事件。本应用<strong>不进行后台定位</strong>，<strong>不保存行动轨迹</strong>，也<strong>不保存经纬度坐标</strong>。</li>
     <li><strong>本地文件夹导出 / Obsidian 同步</strong>：若你主动选择本机目录导出日志或同步至 Obsidian 仓库，本应用仅访问你通过系统文件选择器明确授权的目录。</li>
-    <li>卸载本应用不会自动删除 iCloud 同步数据或已提交的反馈。</li>
+    <li>卸载本应用通常会清除设备本地数据。</li>
   </ul>
 
   <h3>4. iCloud 同步（由 Apple 处理）</h3>
-  <p>若你在设备上登录了 iCloud 且拥有有效订阅，本应用会通过 Apple 的 CloudKit <strong>私有库（Private Database）</strong>，在你的 iPhone 与 Mac 之间同步你的待办、计时状态、多任务工作框、AI 对话历史与偏好、骐记日志正文与事件，以及你在日记中添加的<strong>图片、语音、视频和文件附件</strong>。</p>
+  <p>免费版与付费版均支持 iCloud 同步。只要你在设备上登录了 iCloud，本应用即通过 Apple 的 CloudKit <strong>私有库（Private Database）</strong>，在你的 iPhone 与 Mac 之间同步你的待办、计时状态、多任务工作框、AI 对话历史与偏好、骐记日志正文与事件，以及你在日记中添加的<strong>图片、语音、视频和文件附件</strong>。</p>
   <ul>
     <li>同步数据存储在<strong>你自己的 Apple ID iCloud 私有库</strong>中，受 <strong>Apple 隐私政策与 iCloud 条款</strong>保护；开发者<strong>无法访问、查看、导出或分享</strong>你的私有库内容。</li>
     <li>你可随时在系统 iCloud 设置中关闭本应用的 iCloud 同步，或在 iCloud 存储管理中删除本应用的云端数据。</li>
@@ -70,19 +78,19 @@
   </ul>
 
   <h3>5. 可选云端 AI（Google Gemini）与第三方数据共享说明</h3>
-  <p>本应用优先使用本机确定性规则引擎与设备支持的 <strong>Apple Intelligence 端侧智能</strong>（完全在设备本地运行，数据不离开设备）。对于复杂任务拆解、复盘或语音日记 AI 润色，Keeji Pro / Ultra 订阅用户可选择启用 <strong>Google Gemini 云端大模型</strong>：</p>
+  <p>确定性快捷指令始终在设备本地秒回。对于需要自然语言理解、任务拆解、复盘或语音润色的请求，Keeji Pro / Keeji Super 订阅用户在开启并显式授权后，将优先经加密无状态托管网关发往 <strong>Google Gemini 云端大模型</strong>处理；离线、未授权或达额度上限时，自动回落至设备支持的 <strong>Apple Intelligence 端侧智能</strong>（完全本地运行）与本地规则引擎：</p>
   <ul>
     <li><strong>严格显式授权（默认受开关控制）</strong>：云端 AI 必须由你在「设置 → AI 助手」中手动打开「允许共享给 Gemini」后才会启用；<strong>日志只读点评权限默认严格关闭</strong>，须由你单独二次确认开启。你可随时关闭任一开关立即撤回授权。</li>
-    <li><strong>发送的数据范围</strong>：授权后，仅在触发云端请求时，通过 HTTPS/TLS 传输你的当次提问、相关待办摘要、近期 AI 对话上下文、待办偏好与自定义热词，或你主动请求润色的语音转写纯文字。若你额外开启「允许 AI 阅读日志（仅只读）」，则仅附带近期日志纯文字摘要；<strong>绝不上传任何照片、视频或原始语音音频文件</strong>。</li>
-    <li><strong>托管网关（Cloudflare Workers）</strong>：Keeji 通过 HTTPS 接收请求，验证 Apple 签名的 StoreKit 2 订阅交易，再将必要的文本发给 Google Gemini API。网关不把提问、待办或日记正文写入数据库。Cloudflare D1 按原始订阅交易号（<code>originalTransactionId</code>）保存套餐、试用状态、请求次数、Token 和额度用量及更新时间，用于校验订阅和执行额度限制。该交易号不是付款卡号或 Apple ID，但用于识别同一笔订阅。</li>
-    <li><strong>Google 如何处理内容</strong>：根据 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 条款</a>，付费服务不会使用提示词和回复改进 Google 产品，但 Google 可能为安全、防滥用或履行法律义务，在有限时间内记录这些内容。Keeji 不出售这些数据，也不将其交给广告商或数据经纪商。</li>
+    <li><strong>发送的数据范围</strong>：授权后，仅在触发云端请求时，通过 HTTPS/TLS 传输你的当次提问、相关待办摘要、近期 AI 对话上下文、待办偏好与自定义热词，或你主动请求润色的语音转写纯文字。若你额外开启「允许 AI 阅读日志（仅只读）」，则仅附带近期日志纯文字摘要且<strong>自动剥离所有 <code>📍</code> 事件地点戳与街道地址</strong>；<strong>绝不上传任何位置地址、照片、视频或原始语音音频文件</strong>。</li>
+    <li><strong>无状态托管网关（Cloudflare Workers）</strong>：为保护接口安全并校验订阅额度，请求会经由 Keeji 托管网关（部署于 Cloudflare Workers）加密转发至第三方 AI 服务商 <strong>Google Gemini API</strong>。该网关仅校验 Apple StoreKit 2 签名的匿名订阅交易号（<code>originalTransactionId</code>）并在 Cloudflare D1 中记录 Token/金额配额计数，<strong>绝不记录、存储或留存你的任何提问、待办或日记正文</strong>。</li>
+    <li><strong>第三方隐私保护</strong>：Google 按照其 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 付费服务条款与隐私政策</a>处理请求（Google Gemini 付费 API 不会将你的请求内容用于训练或改进通用模型）。本应用不向任何其他第三方出售或共享上述数据。</li>
   </ul>
 
-  <h3>6. 自愿 AI 报错反馈</h3>
+  <h3>6. 自愿匿名 AI 报错反馈</h3>
   <p>当你认为某次 AI 回答或待办操作不准确，并<strong>主动点击「说错了」且确认提交反馈</strong>时，本应用会将该单轮对话的提问文本、AI 回复、动作执行摘要、可选的期望备注，以及版本号/系统平台/语言，经密钥脱敏后提交至 CloudKit 公有库（<code>AIFeedback</code>）用于开发者排查和改进 AI 解析准确度。</p>
   <ul>
     <li>绝不静默自动上报；仅在你主动点击确认后才发送。</li>
-    <li>应用不会附上完整待办清单、日记快照、媒体附件、Apple ID 或设备唯一标识符。反馈原文可能包含你在这轮对话或备注中输入的信息；CloudKit 可能附带创建记录所需的系统元数据。提交前请检查内容。</li>
+    <li>绝不包含你的完整待办清单快照、骐记日记正文、照片/语音附件、Apple ID 或设备唯一标识符。</li>
     <li>该表已关闭公众与普通用户读取权限（仅写不读），其他用户无法查阅你的反馈。</li>
   </ul>
 
@@ -90,16 +98,15 @@
   <ul>
     <li><strong>本地通知</strong>：用于待办开始/截止提醒、连续计时 25 分钟休息提醒及待办超时/暂停提醒，完全在设备本地调度展示。</li>
     <li><strong>静默远程通知</strong>：仅用于 Apple CloudKit 在你的设备之间触发静默数据同步，<strong>绝不发送任何营销或广告推送</strong>。</li>
-    <li><strong>订阅与付款（由 Apple 处理）</strong>：本应用通过 Apple App Store / StoreKit 提供 <strong>Keeji Pro</strong>（月付 / 年付）与 <strong>Keeji Ultra</strong>（月付）自动续期订阅，支持 iPhone 与 Mac 通用购买；具体价格及适用免费试用期以应用内购买页实时显示为准。付款、续订、管理与退款全部由 Apple 处理，开发者不接触你的付款信息。</li>
+    <li><strong>订阅与付款（由 Apple 处理）</strong>：本应用通过 Apple App Store / StoreKit 提供 <strong>Keeji Pro</strong>（月付 / 年付，符合资格的新用户享 14 天免费试用）与 <strong>Keeji Super</strong>（仅月付，无免费试用，享 3 倍云端 AI 额度）自动续期订阅，支持 iPhone 与 Mac 通用购买；具体价格以应用内购买页实时显示为准。付款、续订、管理与退款全部由 Apple 处理，开发者不接触你的付款信息。</li>
   </ul>
 
   <h3>8. 数据保留、删除与你的选择</h3>
   <div class="table-wrap"><table><thead><tr><th>数据类型</th><th>如何管理或删除</th></tr></thead><tbody>
-    <tr><td>本机待办、设置、骐记日志及媒体附件</td><td>在应用内编辑或删除；在 macOS 上移除应用可能保留本机数据</td></tr>
+    <tr><td>本机待办、设置、骐记日志及媒体附件</td><td>在应用内编辑或删除；卸载应用通常会清除本机数据</td></tr>
     <tr><td>iCloud 私有库中的同步数据（含日记附件）</td><td>通过系统「设置 &gt; Apple ID &gt; iCloud &gt; 管理存储空间」删除</td></tr>
     <tr><td>云端 AI（Gemini）数据共享授权</td><td>随时在应用内「设置 &gt; AI 助手」关闭「允许共享给 Gemini」或「允许 AI 阅读日志」</td></tr>
-    <tr><td>订阅交易号与配额记录</td><td>用于校验订阅和执行额度限制；如需查询或请求删除，可联系开发者</td></tr>
-    <tr><td>主动提交的 AI 报错反馈</td><td>用于排查和改进；如需请求删除，可联系开发者并提供大致提交时间，便于定位</td></tr>
+    <tr><td>订阅配额匿名计数（<code>originalTransactionId</code>）</td><td>仅用于服务端额度风控，不含任何个人身份或业务正文；如需协助清理可发邮件联系开发者</td></tr>
     <tr><td>定位、相机、相册、麦克风、语音识别、通知权限</td><td>随时在 iOS / macOS 系统设置中撤回</td></tr>
     <tr><td>订阅管理与退款</td><td>在 Apple ID「订阅」设置中管理或取消；退款向 Apple 申请</td></tr>
   </tbody></table></div>
@@ -111,9 +118,10 @@
   <p>所有系统权限仅在对应功能触发时按需申请，均不强制捆绑核心待办功能：</p>
   <ul>
     <li><strong>通知</strong>：本地待办与计时提醒。</li>
+    <li><strong>提醒事项（Apple Reminders）</strong>：仅在你主动开启「苹果提醒事项同步」时访问系统提醒事项，用于导入待办、自动同步新建提醒与回写完成状态，数据仅在本机与你自己的 iCloud 间同步，绝不上传开发者服务器。</li>
     <li><strong>定位（使用 App 期间）</strong>：仅在手动开启「记录事件地点」后获取一次地点名称，不后台追踪、不存坐标。</li>
     <li><strong>相机与相册</strong>：仅在你主动拍照或从相册插入图片/视频到日记，或自定义 AI 头像时使用。</li>
-    <li><strong>麦克风与语音识别</strong>：仅在你主动录制语音日志或输入语音指令时使用。语音转写调用 Apple 系统 <code>SFSpeechRecognizer</code>（由 Apple 按其隐私政策处理），不会将原始音频发送至第三方 AI。</li>
+    <li><strong>麦克风与语音识别</strong>：仅在你主动录制语音日志或输入语音指令时使用。语音转写优先使用 Apple 端侧离线语音识别；若设备未下载对应语言离线包或端侧识别失败，会回退至 Apple 系统在线语音识别服务（<code>SFSpeechRecognizer</code>，由 Apple 按其隐私政策处理），不会将原始音频发送至开发者服务器或第三方 AI。</li>
   </ul>
 
   <h3>11. 政策变更</h3>
@@ -130,22 +138,30 @@
   <h2 id="en">English</h2>
 
   <h3>1. Introduction</h3>
-  <p>Welcome to Keeji (Chinese name: 骐记待办) (the “App”). This Privacy Policy explains how the App handles your data, when data leaves your device, whether data is shared with third parties, how it is retained or deleted, and the privacy controls available to you.</p>
+  <p>Welcome to Keeji (Chinese name: 骐记待办) (the “App”). This Privacy Policy explains how the App handles your data, when data leaves your device, whether data is shared with third parties, how it is retained or deleted, and the privacy controls available to you. This Policy is designed to meet App Store Review Guidelines 5.1.1(i) and 5.1.2(i).</p>
   <p>Keeji is a native iPhone and Mac to-do, focus timer, and journaling app. It requires <strong>no developer account sign-up</strong>, shows <strong>no ads</strong>, and integrates <strong>no third-party analytics, tracking, or advertising SDKs</strong>. Your data is stored locally on your device by default, with optional sync through your own iCloud private database and optional, explicitly authorized cloud AI processing.</p>
 
   <h3>2. What We Do Not Collect &amp; Scope of Data Processing</h3>
-  <p>Keeji does not ask you for the identity information below or use advertising tracking data. Text you choose to enter may still contain personal information you included.</p>
+  <p>The developer <strong>never collects</strong>:</p>
   <ul>
     <li>Your name, email address, phone number, postal address, or account credentials (there is no sign-up or login)</li>
     <li>Advertising identifiers (IDFA), cross-app tracking identifiers, or continuous GPS location trails</li>
     <li>Third-party usage analytics, profiling, or behavioral ad data</li>
     <li>Payment card details, bank accounts, or Apple ID passwords (all billing is handled by Apple; see Section 7)</li>
   </ul>
-  <p>In addition to the Apple services described below, these are two ways you can choose to send content off your device:</p>
+  <p>Data is transmitted outside your device (beyond your own Apple iCloud account) only in two strictly user-initiated cases:</p>
   <ul>
     <li><strong>Opt-in Cloud AI (Google Gemini)</strong>: only after you subscribe and explicitly turn on “Allow sharing with Gemini” in Settings → AI Assistant (see Section 5).</li>
-    <li><strong>Voluntary AI Error Feedback</strong>: only when you actively tap “That’s wrong” on an AI reply and confirm submission (see Section 6).</li>
+    <li><strong>Voluntary Anonymous AI Error Feedback</strong>: only when you actively tap “That’s wrong” on an AI reply and confirm submission (see Section 6).</li>
   </ul>
+  <p>Accordingly, the App Store App Privacy label discloses the following 4 items (all used solely for <strong>App Functionality</strong> and <strong>Not Used for Tracking</strong>; the first 3 are marked <strong>Linked to You</strong> because quota ledgers and feedback records reference Apple’s pseudonymous <code>originalTransactionId</code> or CloudKit container creator ID—never your name, email, or phone number; Coarse Location is marked <strong>Not Linked to You</strong>):</p>
+  <ul>
+    <li><strong>Purchases → Purchase History</strong>: subscription tier and anonymized StoreKit <code>originalTransactionId</code> verified by our gateway to enforce cloud AI quotas;</li>
+    <li><strong>User Content → Other User Content</strong>: plain-text prompts/context sent only when you opt in to Cloud AI or voluntarily submit an AI error report;</li>
+    <li><strong>Usage Data → Product Interaction</strong>: cloud AI request/token quota counters and route metadata included in voluntary AI error feedback;</li>
+    <li><strong>Location → Coarse Location (Not Linked to You)</strong>: one-shot place-name lookup only when you explicitly turn on “Record event location”; never tracked in the background and no coordinates are stored.</li>
+  </ul>
+  <p>Keeji does <strong>not</strong> collect your precise location or audio recordings to developer servers or third-party AI providers (see Sections 3, 5, and 10).</p>
 
   <h3>3. Data Stored on Your Device</h3>
   <p>Your to-dos, sets, board status, focus-timer records, journal entries and events, photos/videos/voice notes/file attachments, custom vocabulary, and preferences are stored in <strong>your device’s local sandbox</strong> by default. The developer cannot access your local device data.</p>
@@ -156,7 +172,7 @@
   </ul>
 
   <h3>4. iCloud Sync (Processed by Apple)</h3>
-  <p>If you are signed in to iCloud and hold an active subscription, the App syncs your to-dos, timers, multitask focus box, AI chat history and preferences, journal text and events, and <strong>journal attachments (photos, voice notes, videos, and files)</strong> across your iPhone and Mac using Apple’s CloudKit <strong>Private Database</strong>.</p>
+  <p>iCloud sync is included in both the Free plan and Keeji Pro. When you are signed in to iCloud, the App syncs your to-dos, timers, multitask focus box, AI chat history and preferences, journal text and events, and <strong>journal attachments (photos, voice notes, videos, and files)</strong> across your iPhone and Mac using Apple’s CloudKit <strong>Private Database</strong>.</p>
   <ul>
     <li>All synced records live in <strong>your own Apple ID’s iCloud Private Database</strong> under <strong>Apple’s Privacy Policy and iCloud terms</strong>. The developer <strong>cannot access, view, export, or share</strong> your private database.</li>
     <li>You can disable iCloud sync or delete the App’s iCloud data at any time in Apple system iCloud Settings.</li>
@@ -164,19 +180,19 @@
   </ul>
 
   <h3>5. Optional Cloud AI (Google Gemini) &amp; Third-Party Sharing Disclosure</h3>
-  <p>Keeji prioritizes local deterministic rules and <strong>Apple Intelligence</strong> on-device models (which run entirely on your device). For complex planning, breakdowns, reviews, or transcript polishing, Keeji Pro / Ultra subscribers may optionally enable <strong>Google Gemini Cloud AI</strong>:</p>
+  <p>Deterministic commands always run locally on your device. For natural-language planning, task breakdowns, reviews, or transcript polishing, when Keeji Pro or Keeji Super subscribers enable and explicitly authorize Cloud AI, requests are routed first to <strong>Google Gemini Cloud AI</strong> via our encrypted stateless gateway, automatically falling back to on-device <strong>Apple Intelligence</strong> (when supported) and local rules when offline, unauthorized, or when a quota limit is reached:</p>
   <ul>
     <li><strong>Explicit Opt-In Control</strong>: Cloud AI is only used after you manually turn on “Allow sharing with Gemini” in Settings → AI Assistant. <strong>Read-only journal access is off by default</strong> and requires a separate explicit confirmation. You can turn either toggle off at any time to immediately revoke permission.</li>
-    <li><strong>Data Sent When Authorized</strong>: Only when a cloud request is made, the App sends over HTTPS/TLS your prompt, relevant to-do context, recent AI chat history, scheduling preferences/vocabulary, or the plain-text transcript you asked to polish. If you separately enabled read-only journal review, only recent journal text summaries are included; <strong>photos, videos, and raw audio recordings are never uploaded to Cloud AI</strong>.</li>
-    <li><strong>Managed Gateway (Cloudflare Workers)</strong>: Keeji receives requests over HTTPS, verifies the Apple-signed StoreKit 2 subscription transaction, and forwards the necessary text to the Google Gemini API. The gateway does not write prompts, to-dos, or journal text to its database. Cloudflare D1 stores plan, trial status, request counts, token and quota usage, and update time under the original subscription transaction identifier (<code>originalTransactionId</code>) to verify access and enforce limits. This is not your payment card number or Apple ID, but it identifies the same subscription over time.</li>
-    <li><strong>How Google handles content</strong>: Under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>, Google does not use prompts or replies from its paid services to improve its products. It may log them for a limited time for security, abuse prevention, or legally required disclosures. Keeji does not sell this data or share it with advertisers or data brokers.</li>
+    <li><strong>Data Sent When Authorized</strong>: Only when a cloud request is made, the App sends over HTTPS/TLS your prompt, relevant to-do context, recent AI chat history, scheduling preferences/vocabulary, or the plain-text transcript you asked to polish. If you separately enabled read-only journal review, only recent journal text summaries are included with <strong>all <code>📍</code> event location stamps and street addresses automatically stripped</strong>; <strong>location addresses, photos, videos, and raw audio recordings are never uploaded to Cloud AI</strong>.</li>
+    <li><strong>Stateless Managed Gateway (Cloudflare Workers)</strong>: To protect API credentials and enforce subscription quotas, requests pass over TLS through Keeji’s managed gateway on Cloudflare Workers to third-party AI provider <strong>Google Gemini API</strong>. The gateway verifies Apple’s anonymized StoreKit 2 <code>originalTransactionId</code> and stores only token/USD quota counters in Cloudflare D1 — <strong>it never logs or retains your prompts, to-dos, or journal text</strong>.</li>
+    <li><strong>Third-Party Protections</strong>: Google processes requests under the <a href="https://ai.google.dev/gemini-api/terms">Google Gemini API Paid Services Terms and Privacy Policy</a> (paid API requests are not used to train Google’s general models). Keeji never sells your data or shares it with advertisers or data brokers.</li>
   </ul>
 
-  <h3>6. Voluntary AI Error Feedback</h3>
+  <h3>6. Voluntary Anonymous AI Error Feedback</h3>
   <p>Only when you actively tap “That’s wrong” on an AI response and confirm submission, the App sends that turn’s prompt, AI reply, planned/executed action summary, optional user note, and app version/platform/language (with API keys redacted) to CloudKit (<code>AIFeedback</code>) so the developer can improve AI accuracy.</p>
   <ul>
     <li>Never sent silently or automatically.</li>
-    <li>Keeji does not attach your full to-do board, journal snapshot, media files, Apple ID, or device identifiers. Feedback text can include information entered in the conversation or note, and CloudKit may attach system metadata needed to create the record. Check the content before submitting.</li>
+    <li>Never includes your full to-do board snapshot, journal entries, media files, Apple ID, or device identifiers.</li>
     <li>Public and authenticated read access is disabled (write-only for users), so no other user can read your feedback.</li>
   </ul>
 
@@ -184,16 +200,15 @@
   <ul>
     <li><strong>Local Notifications</strong>: scheduled locally on your device for start/due alerts, 25-minute focus break reminders, and overdue/paused notices.</li>
     <li><strong>Silent Remote Notifications</strong>: used exclusively by Apple CloudKit for background private-database sync; <strong>never used for marketing pushes</strong>.</li>
-    <li><strong>Subscriptions (Processed by Apple)</strong>: Keeji offers auto-renewable <strong>Keeji Pro</strong> (monthly / yearly) and <strong>Keeji Ultra</strong> (monthly) subscriptions as a Universal Purchase across iPhone and Mac. Exact prices and any eligible introductory free trial are shown dynamically in the App Store purchase sheet. Billing, renewals, and refunds are handled exclusively by Apple.</li>
+    <li><strong>Subscriptions (Processed by Apple)</strong>: Keeji offers auto-renewable <strong>Keeji Pro</strong> (monthly / yearly, with a 14-day free trial for eligible new subscribers) and <strong>Keeji Super</strong> (monthly only, no free trial, 3× cloud AI quota) subscriptions as a Universal Purchase across iPhone and Mac. Exact prices are shown dynamically in the App Store purchase sheet. Billing, renewals, and refunds are handled exclusively by Apple.</li>
   </ul>
 
   <h3>8. Retention, Deletion &amp; Your Choices</h3>
   <div class="table-wrap"><table><thead><tr><th>Type of data</th><th>How to manage or delete</th></tr></thead><tbody>
-    <tr><td>Local to-dos, settings, journal entries &amp; attachments</td><td>Edit or delete in the App. Removing the app may leave app data on macOS.</td></tr>
+    <tr><td>Local to-dos, settings, journal entries &amp; attachments</td><td>Edit or delete in the App; uninstalling the App typically removes local data</td></tr>
     <tr><td>iCloud Private Database data (including attachments)</td><td>Manage or delete in Settings &gt; Apple ID &gt; iCloud &gt; Manage Storage</td></tr>
     <tr><td>Cloud AI (Gemini) sharing consent</td><td>Toggle off “Allow sharing with Gemini” or “Allow AI to read journal” anytime in Settings &gt; AI Assistant</td></tr>
-    <tr><td>Subscription transaction identifier and quota records</td><td>Used to verify access and enforce quotas. Contact the developer to ask about access or deletion.</td></tr>
-    <tr><td>AI error feedback you submit</td><td>Used to investigate and improve the feature. To request deletion, contact the developer with the approximate submission time so we can locate it.</td></tr>
+    <tr><td>Anonymous quota counters (<code>originalTransactionId</code>)</td><td>Contains no personal identity or content; email the developer if you want assistance clearing quota records</td></tr>
     <tr><td>Location, Camera, Photos, Microphone, Speech &amp; Notifications</td><td>Manage or revoke anytime in iOS / macOS System Settings</td></tr>
     <tr><td>Subscriptions &amp; refunds</td><td>Manage or cancel in Apple ID Subscriptions; request refunds from Apple</td></tr>
   </tbody></table></div>
@@ -204,9 +219,10 @@
   <h3>10. Permissions &amp; Data Minimization</h3>
   <ul>
     <li><strong>Notifications</strong>: local task and timer reminders.</li>
+    <li><strong>Reminders (Apple Reminders)</strong>: accessed only when you explicitly enable Apple Reminders sync to import reminders, auto-sync new items, and write completion status back; never sent to developer servers.</li>
     <li><strong>Location (When In Use)</strong>: one-shot place-name lookup only when you opt in to “Record event location”; no background tracking or stored coordinates.</li>
     <li><strong>Camera &amp; Photos</strong>: only when you capture or attach media to a journal entry or choose a custom AI avatar.</li>
-    <li><strong>Microphone &amp; Speech Recognition</strong>: only when you record voice notes or voice commands. Transcription uses Apple’s <code>SFSpeechRecognizer</code> under Apple’s Privacy Policy; raw audio is never sent to third-party AI.</li>
+    <li><strong>Microphone &amp; Speech Recognition</strong>: only when you record voice notes or voice commands. Transcription prefers Apple on-device speech recognition and, if an offline language pack is unavailable or on-device recognition fails, falls back to Apple’s online <code>SFSpeechRecognizer</code> service under Apple’s Privacy Policy; raw audio is never sent to developer servers or third-party AI.</li>
   </ul>
 
   <h3>11. Changes to This Policy</h3>

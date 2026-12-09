@@ -121,7 +121,7 @@
     <li><strong>提醒事项（Apple Reminders）</strong>：仅在你主动开启「苹果提醒事项同步」时访问系统提醒事项，用于导入待办、自动同步新建提醒与回写完成状态，数据仅在本机与你自己的 iCloud 间同步，绝不上传开发者服务器。</li>
     <li><strong>定位（使用 App 期间）</strong>：仅在手动开启「记录事件地点」后获取一次地点名称，不后台追踪、不存坐标。</li>
     <li><strong>相机与相册</strong>：仅在你主动拍照或从相册插入图片/视频到日记，或自定义 AI 头像时使用。</li>
-    <li><strong>麦克风与语音识别</strong>：仅在你主动录制语音日志或输入语音指令时使用。语音转写优先使用 Apple 端侧离线语音识别；若设备未下载对应语言离线包或端侧识别失败，会回退至 Apple 系统在线语音识别服务（<code>SFSpeechRecognizer</code>，由 Apple 按其隐私政策处理），不会将原始音频发送至开发者服务器或第三方 AI。</li>
+    <li><strong>麦克风与语音识别</strong>：仅在你主动输入语音指令或录制语音日志时使用。其中，<strong>AI 语音指令</strong>可调用 Apple 系统在线语音识别服务（<code>SFSpeechRecognizer</code>，由 Apple 按其隐私政策处理）以提升中英混说准确度，断网时自动回退至本机离线语音包；<strong>语音日记转写</strong>优先使用 Apple 端侧离线语音识别，设备未安装离线包或端侧识别失败时回退至 Apple 系统在线语音识别服务。两种场景均绝不会将你的原始音频发送至开发者服务器或 Google Gemini 等第三方 AI。</li>
   </ul>
 
   <h3>11. 政策变更</h3>
@@ -222,7 +222,7 @@
     <li><strong>Reminders (Apple Reminders)</strong>: accessed only when you explicitly enable Apple Reminders sync to import reminders, auto-sync new items, and write completion status back; never sent to developer servers.</li>
     <li><strong>Location (When In Use)</strong>: one-shot place-name lookup only when you opt in to “Record event location”; no background tracking or stored coordinates.</li>
     <li><strong>Camera &amp; Photos</strong>: only when you capture or attach media to a journal entry or choose a custom AI avatar.</li>
-    <li><strong>Microphone &amp; Speech Recognition</strong>: only when you record voice notes or voice commands. Transcription prefers Apple on-device speech recognition and, if an offline language pack is unavailable or on-device recognition fails, falls back to Apple’s online <code>SFSpeechRecognizer</code> service under Apple’s Privacy Policy; raw audio is never sent to developer servers or third-party AI.</li>
+    <li><strong>Microphone &amp; Speech Recognition</strong>: only when you dictate voice commands or record voice journal notes. <strong>AI voice commands</strong> may use Apple’s online speech recognition service (<code>SFSpeechRecognizer</code>, governed by Apple’s Privacy Policy) for higher bilingual accuracy and automatically fall back to on-device packs when offline; <strong>voice journal transcription</strong> prefers Apple on-device speech recognition and falls back to Apple’s online service only if an offline pack is unavailable or on-device recognition fails. In both cases, raw audio is never sent to developer servers or third-party AI such as Google Gemini.</li>
   </ul>
 
   <h3>11. Changes to This Policy</h3>

@@ -52,14 +52,13 @@
     <li><strong>可选云端 AI（Google Gemini）</strong>：仅当你开启订阅并在「设置 → AI 助手」中手动打开「允许共享给 Gemini」开关后，才会将当次请求所需文本经加密无状态网关发往 Google Gemini 处理（详见第 5 节）。</li>
     <li><strong>自愿匿名 AI 报错反馈</strong>：仅当你主动在某条 AI 回复上点击「说错了」并确认提交时，才会上传该轮脱敏报错记录用于改进 AI 准确度（详见第 6 节）。</li>
   </ul>
-  <p>据此，本应用在 App Store 隐私营养标签中如实申报以下 4 项（全部<strong>仅用于 App 功能</strong>、<strong>绝不用于追踪</strong>；前 3 项因关联了 Apple 匿名订阅交易号 <code>originalTransactionId</code> 或 CloudKit 容器创建者标识按规范标注为「关联到用户」，不含你的真实姓名、邮箱或手机号；粗略位置标注为「不关联用户」）：</p>
+  <p>据此，本应用在 App Store 隐私营养标签中如实申报以下 3 项（全部<strong>仅用于 App 功能</strong>、<strong>绝不用于追踪</strong>；因关联了 Apple 匿名订阅交易号 <code>originalTransactionId</code> 或 CloudKit 容器创建者标识按规范标注为「关联到用户」，不含你的真实姓名、邮箱或手机号）：</p>
   <ul>
     <li><strong>购买项目 → 购买记录</strong>：云端 AI 托管网关按 StoreKit 订阅档位与匿名交易号校验会员权益与配额；</li>
     <li><strong>用户内容 → 其他用户内容</strong>：仅在你主动开启云端 AI 共享或主动提交 AI 报错反馈时传输的纯文字内容；</li>
-    <li><strong>使用数据 → 产品交互</strong>：云端 AI 额度调用次数/Token 计数与自愿报错反馈中的功能路由信息；</li>
-    <li><strong>位置 → 粗略位置（不关联用户）</strong>：仅在你手动开启「记录事件地点」时单次获取地点名称，不后台追踪、不存经纬度。</li>
+    <li><strong>使用数据 → 产品交互</strong>：云端 AI 额度调用次数/Token 计数与自愿报错反馈中的功能路由信息。</li>
   </ul>
-  <p>本应用<strong>不收集</strong>你的精确位置或音频数据至开发者服务器或第三方 AI（详见第 3、5、10 节）。</p>
+  <p>本应用<strong>不向开发者服务器或第三方 AI 收集或上传你的位置数据或音频文件</strong>：可选事件地点戳仅保存在你的本机与个人私有 iCloud（详见第 3、4、5、10 节）。</p>
 
   <h3>3. 本机存储的数据</h3>
   <p>你创建的待办、待办集、看板状态、专注计时记录、骐记日志正文与事件、照片/视频/语音/文件附件、自定义词汇与偏好设置，默认保存在<strong>你的设备本地沙盒</strong>中，开发者无法访问你设备上的本地数据。</p>
@@ -81,9 +80,9 @@
   <p>确定性快捷指令始终在设备本地秒回。对于需要自然语言理解、任务拆解、复盘或语音润色的请求，Keeji Pro / Keeji Super 订阅用户在开启并显式授权后，将优先经加密无状态托管网关发往 <strong>Google Gemini 云端大模型</strong>处理；离线、未授权或达额度上限时，自动回落至设备支持的 <strong>Apple Intelligence 端侧智能</strong>（完全本地运行）与本地规则引擎：</p>
   <ul>
     <li><strong>严格显式授权（默认受开关控制）</strong>：云端 AI 必须由你在「设置 → AI 助手」中手动打开「允许共享给 Gemini」后才会启用；<strong>日志只读点评权限默认严格关闭</strong>，须由你单独二次确认开启。你可随时关闭任一开关立即撤回授权。</li>
-    <li><strong>发送的数据范围</strong>：授权后，仅在触发云端请求时，通过 HTTPS/TLS 传输你的当次提问、相关待办摘要、近期 AI 对话上下文、待办偏好与自定义热词，或你主动请求润色的语音转写纯文字。若你额外开启「允许 AI 阅读日志（仅只读）」，则仅附带近期日志纯文字摘要且<strong>自动剥离所有 <code>📍</code> 事件地点戳与街道地址</strong>；<strong>绝不上传任何位置地址、照片、视频或原始语音音频文件</strong>。</li>
+    <li><strong>发送的数据范围</strong>：授权后，仅在触发云端请求时，通过 HTTPS/TLS 传输你的当次提问、相关待办摘要、近期 AI 对话上下文、待办偏好与自定义热词，或你主动请求润色的语音转写纯文字。若你额外开启「允许 AI 阅读日志（仅只读）」或使用「日记提取待办」，则仅附带日志纯文字内容且<strong>自动按事件已知地址与 <code>📍</code> 标记剥离地点戳（含删去 <code>📍</code> 或跨行换行的地址）</strong>；<strong>绝不上传事件地点戳、照片、视频或原始语音音频文件</strong>。</li>
     <li><strong>无状态托管网关（Cloudflare Workers）</strong>：为保护接口安全并校验订阅额度，请求会经由 Keeji 托管网关（部署于 Cloudflare Workers）加密转发至第三方 AI 服务商 <strong>Google Gemini API</strong>。该网关仅校验 Apple StoreKit 2 签名的匿名订阅交易号（<code>originalTransactionId</code>）并在 Cloudflare D1 中记录 Token/金额配额计数，<strong>绝不记录、存储或留存你的任何提问、待办或日记正文</strong>。</li>
-    <li><strong>第三方隐私保护</strong>：Google 按照其 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 付费服务条款与隐私政策</a>处理请求（Google Gemini 付费 API 不会将你的请求内容用于训练或改进通用模型）。本应用不向任何其他第三方出售或共享上述数据。</li>
+    <li><strong>第三方隐私保护</strong>：Google 按照其 <a href="https://ai.google.dev/gemini-api/terms">Gemini API 付费服务条款与隐私政策</a>处理请求——Google 付费 API <strong>不会将你的请求内容用于训练或改进通用模型</strong>，但 Google 可能会按其条款在有限期限内短期留存请求日志用于滥用监测与安全合规。本应用不向任何其他第三方出售或共享上述数据。</li>
   </ul>
 
   <h3>6. 自愿匿名 AI 报错反馈</h3>
@@ -154,14 +153,13 @@
     <li><strong>Opt-in Cloud AI (Google Gemini)</strong>: only after you subscribe and explicitly turn on “Allow sharing with Gemini” in Settings → AI Assistant (see Section 5).</li>
     <li><strong>Voluntary Anonymous AI Error Feedback</strong>: only when you actively tap “That’s wrong” on an AI reply and confirm submission (see Section 6).</li>
   </ul>
-  <p>Accordingly, the App Store App Privacy label discloses the following 4 items (all used solely for <strong>App Functionality</strong> and <strong>Not Used for Tracking</strong>; the first 3 are marked <strong>Linked to You</strong> because quota ledgers and feedback records reference Apple’s pseudonymous <code>originalTransactionId</code> or CloudKit container creator ID—never your name, email, or phone number; Coarse Location is marked <strong>Not Linked to You</strong>):</p>
+  <p>Accordingly, the App Store App Privacy label discloses the following 3 items (all used solely for <strong>App Functionality</strong> and <strong>Not Used for Tracking</strong>; marked <strong>Linked to You</strong> because quota ledgers and feedback records reference Apple’s pseudonymous <code>originalTransactionId</code> or CloudKit container creator ID—never your name, email, or phone number):</p>
   <ul>
     <li><strong>Purchases → Purchase History</strong>: subscription tier and anonymized StoreKit <code>originalTransactionId</code> verified by our gateway to enforce cloud AI quotas;</li>
     <li><strong>User Content → Other User Content</strong>: plain-text prompts/context sent only when you opt in to Cloud AI or voluntarily submit an AI error report;</li>
-    <li><strong>Usage Data → Product Interaction</strong>: cloud AI request/token quota counters and route metadata included in voluntary AI error feedback;</li>
-    <li><strong>Location → Coarse Location (Not Linked to You)</strong>: one-shot place-name lookup only when you explicitly turn on “Record event location”; never tracked in the background and no coordinates are stored.</li>
+    <li><strong>Usage Data → Product Interaction</strong>: cloud AI request/token quota counters and route metadata included in voluntary AI error feedback.</li>
   </ul>
-  <p>Keeji does <strong>not</strong> collect your precise location or audio recordings to developer servers or third-party AI providers (see Sections 3, 5, and 10).</p>
+  <p>Keeji does <strong>not</strong> collect or upload your location data or audio recordings to developer servers or third-party AI providers: optional event location stamps stay strictly on your device and in your own private iCloud database (see Sections 3, 4, 5, and 10).</p>
 
   <h3>3. Data Stored on Your Device</h3>
   <p>Your to-dos, sets, board status, focus-timer records, journal entries and events, photos/videos/voice notes/file attachments, custom vocabulary, and preferences are stored in <strong>your device’s local sandbox</strong> by default. The developer cannot access your local device data.</p>
@@ -183,9 +181,9 @@
   <p>Deterministic commands always run locally on your device. For natural-language planning, task breakdowns, reviews, or transcript polishing, when Keeji Pro or Keeji Super subscribers enable and explicitly authorize Cloud AI, requests are routed first to <strong>Google Gemini Cloud AI</strong> via our encrypted stateless gateway, automatically falling back to on-device <strong>Apple Intelligence</strong> (when supported) and local rules when offline, unauthorized, or when a quota limit is reached:</p>
   <ul>
     <li><strong>Explicit Opt-In Control</strong>: Cloud AI is only used after you manually turn on “Allow sharing with Gemini” in Settings → AI Assistant. <strong>Read-only journal access is off by default</strong> and requires a separate explicit confirmation. You can turn either toggle off at any time to immediately revoke permission.</li>
-    <li><strong>Data Sent When Authorized</strong>: Only when a cloud request is made, the App sends over HTTPS/TLS your prompt, relevant to-do context, recent AI chat history, scheduling preferences/vocabulary, or the plain-text transcript you asked to polish. If you separately enabled read-only journal review, only recent journal text summaries are included with <strong>all <code>📍</code> event location stamps and street addresses automatically stripped</strong>; <strong>location addresses, photos, videos, and raw audio recordings are never uploaded to Cloud AI</strong>.</li>
+    <li><strong>Data Sent When Authorized</strong>: Only when a cloud request is made, the App sends over HTTPS/TLS your prompt, relevant to-do context, recent AI chat history, scheduling preferences/vocabulary, or the plain-text transcript you asked to polish. If you separately enabled read-only journal review or use “Extract To-Dos from Journal,” only plain-text journal content is included with <strong>known event addresses and <code>📍</code> location stamps automatically stripped (including wrapped lines or removed <code>📍</code> markers)</strong>; <strong>event location stamps, photos, videos, and raw audio recordings are never uploaded to Cloud AI</strong>.</li>
     <li><strong>Stateless Managed Gateway (Cloudflare Workers)</strong>: To protect API credentials and enforce subscription quotas, requests pass over TLS through Keeji’s managed gateway on Cloudflare Workers to third-party AI provider <strong>Google Gemini API</strong>. The gateway verifies Apple’s anonymized StoreKit 2 <code>originalTransactionId</code> and stores only token/USD quota counters in Cloudflare D1 — <strong>it never logs or retains your prompts, to-dos, or journal text</strong>.</li>
-    <li><strong>Third-Party Protections</strong>: Google processes requests under the <a href="https://ai.google.dev/gemini-api/terms">Google Gemini API Paid Services Terms and Privacy Policy</a> (paid API requests are not used to train Google’s general models). Keeji never sells your data or shares it with advertisers or data brokers.</li>
+    <li><strong>Third-Party Protections</strong>: Google processes requests under the <a href="https://ai.google.dev/gemini-api/terms">Google Gemini API Paid Services Terms and Privacy Policy</a>: paid API requests are <strong>not used to train</strong> Google’s general models, though Google may briefly retain request logs for abuse monitoring and safety compliance under its terms. Keeji never sells your data or shares it with advertisers or data brokers.</li>
   </ul>
 
   <h3>6. Voluntary Anonymous AI Error Feedback</h3>
